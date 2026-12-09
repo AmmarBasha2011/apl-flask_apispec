@@ -1,20 +1,20 @@
 {
-  "name": "flask_apispec",
-  "package": "flask-apispec",
-  "version": "1.0.0",
-  "title": "مكتبة flask_apispec — مكتبة flask_apispec للغة APL للغة APL",
-  "description": "مكتبة flask_apispec للغة APL. كلمات عربية للغة APL تلف حزمة flask_apispec.",
-  "entry": "flask_apispec_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flask-apispec"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flask_apispec"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flask_apispec"
+ "name": "flask_apispec",
+ "package": "flask-apispec",
+ "version": "1.0.0",
+ "title": "مكتبة flask_apispec للغة APL",
+ "description": "مكتبة flask_apispec للغة APL. كلمات عربية للغة APL تلف حزمة flask_apispec.",
+ "entry": "flask_apispec_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flask-apispec"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flask_apispec"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flask_apispec"
 }
